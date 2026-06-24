@@ -1,0 +1,51 @@
+.container{
+    width: 1000px; height: 600px; display: flex; flex-direction: column; border: 5px solid black;
+}
+
+.smallbox{
+    width: 1000px; height: 100px; display: flex; flex-direction: row; justify-content: space-around; text-align: center; border-bottom: 5px solid black;
+}
+
+.smallbox1{
+    background-color: pink; width: 500px;
+}
+
+.smallbox2{
+    background-color: pink; width: 500px; border-right: 5px black solid; border-left: black solid 5px;
+}
+
+.smallbox3{
+    background-color: pink; width: 500px;
+}
+
+.container2{
+    width: 1000px; height: 600px; display: flex; justify-content: space-around;
+}
+
+.smallbox4{
+    background-color: maroon; width: 500px; border-right: 5px solid black; display: flex; flex-direction: column; align-items: center; justify-content: center;
+}
+
+.smallbox5{
+    background-color: yellow; width: 75px; height: 75px;
+}
+
+.smallbox6{
+    background-color:grey; display: flex; flex-direction: column; justify-content: space-evenly; width: 500px; text-align: center; gap: 15px; padding: 0px;
+}
+
+.smallbox7{
+    height: 110px;
+}
+
+.smallbox8{
+    height: 110px; border-top: solid 5px black;
+}
+
+.smallbox9{
+    height: 110px; border-top: solid 5px black;
+}
+
+.smallbox10{
+    height: 110px; border-top: solid 5px black;
+}
